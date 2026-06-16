@@ -55,6 +55,7 @@ Comprehensive testing strategy including:
 Visual representation of testing scope and feature coverage.
 screenshots
     ├── 1.png
+    
   
 
 ### 📝 Test Scenarios
